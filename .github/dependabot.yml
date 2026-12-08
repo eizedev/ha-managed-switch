@@ -8,6 +8,11 @@ updates:
       # Wait a week before proposing a freshly published version: a just-published release has
       # had no time for anyone to notice if it is malicious or broken.
       default-days: 7
+    groups:
+      # minor and patch updates of this ecosystem come as one pull request; majors stay separate
+      uv-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     labels: ["dependencies"]
     commit-message:
       prefix: "build(deps)"
@@ -18,6 +23,10 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+    groups:
+      card-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     labels: ["dependencies"]
     commit-message:
       prefix: "build(deps)"
@@ -28,6 +37,10 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+    groups:
+      actions-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     labels: ["dependencies"]
     commit-message:
       prefix: "ci(deps)"
@@ -38,6 +51,10 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+    groups:
+      demo-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     ignore:
       # The demo runs the oldest Home Assistant CI tests; it moves with CI, not on its own.
       - dependency-name: "homeassistant"
