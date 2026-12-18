@@ -62,17 +62,15 @@ def device_info(entry: SwitchConfigEntry) -> DeviceInfo:
     """Describe the switch of an entry for the device registry."""
     slow = entry.runtime_data.slow.data
     system = slow.system
-    info = DeviceInfo(
+    return DeviceInfo(
         identifiers={(DOMAIN, entry_uid(entry))},
+        connections={(CONNECTION_NETWORK_MAC, entry.unique_id)} if entry.unique_id else set(),
         manufacturer=vendor(system),
         model=model(system, slow.chassis),
         name=entry.title,
         sw_version=firmware(system, slow.chassis),
         configuration_url=f"http://{url_host(entry.data[CONF_HOST])}/",
     )
-    if entry.unique_id:
-        info["connections"] = {(CONNECTION_NETWORK_MAC, entry.unique_id)}
-    return info
 
 
 @callback

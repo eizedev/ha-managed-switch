@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Install from the HACS default list: search for **Managed Switch (SNMP)** in HACS. The README
+  and the installation page no longer ask you to add the repository as a custom repository.
+
 ## [0.6.0] - 2026-11-02
 
 ### Added

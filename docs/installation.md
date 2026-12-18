@@ -4,15 +4,10 @@ Requires Home Assistant 2026.10.3 or newer.
 
 ## In HACS
 
+In HACS, search for **Managed Switch (SNMP)**, install it, then restart Home Assistant. The button
+opens it in HACS directly:
+
 [![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=eizedev&repository=ha-managed-switch&category=integration)
-
-Or in HACS: the three dots, *Custom repositories*, add this URL with the type *Integration*:
-
-```text
-https://github.com/eizedev/ha-managed-switch
-```
-
-Install **Managed Switch (SNMP)**, then restart Home Assistant.
 
 ## Without HACS
 
