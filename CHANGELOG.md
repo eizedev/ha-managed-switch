@@ -6,10 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-18
+
 ### Changed
 
 - Install from the HACS default list: search for **Managed Switch (SNMP)** in HACS. The README
   and the installation page no longer ask you to add the repository as a custom repository.
+  [#60](https://github.com/eizedev/ha-managed-switch/pull/60)
 
 ## [0.6.0] - 2026-11-02
 
@@ -133,7 +136,8 @@ First release.
 - Switch events (uplink or trunk down, slower port, restart, new device) and a notification
   blueprint; diagnostics without addresses; an example dashboard.
 
-[Unreleased]: https://github.com/eizedev/ha-managed-switch/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/eizedev/ha-managed-switch/compare/v0.6.1...HEAD
+[0.6.1]: https://github.com/eizedev/ha-managed-switch/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/eizedev/ha-managed-switch/compare/v0.5.1...v0.6.0
 [0.5.1]: https://github.com/eizedev/ha-managed-switch/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/eizedev/ha-managed-switch/compare/v0.4.0...v0.5.0
