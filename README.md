@@ -51,8 +51,8 @@ Switch**, and choose the switch. Details: [Switch card](https://ha-managed-switc
 ## Install
 
 In HACS, search for **Managed Switch (SNMP)** (or use the button above), install it and restart
-Home Assistant. Then add the integration once per switch. Requires Home Assistant 2026.10.3 or newer. Details:
-[Installation](https://ha-managed-switch.eize.dev/installation/).
+Home Assistant. Then add the integration once per switch. Requires Home Assistant 2026.10.3 or
+newer. Details: [Installation](https://ha-managed-switch.eize.dev/installation/).
 
 ## Blueprints
 
