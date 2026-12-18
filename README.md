@@ -2,7 +2,7 @@
 
 | HACS | Release | CI | License |
 | ---- | ------- | -- | ------- |
-| [![HACS custom](https://img.shields.io/badge/HACS-custom-41BDF5?cacheSeconds=3600)](https://hacs.xyz/docs/faq/custom_repositories/) | [![Release](https://img.shields.io/github/v/release/eizedev/ha-managed-switch?cacheSeconds=3600)](https://github.com/eizedev/ha-managed-switch/releases) | [![CI](https://github.com/eizedev/ha-managed-switch/actions/workflows/ci.yml/badge.svg)](https://github.com/eizedev/ha-managed-switch/actions/workflows/ci.yml) | [![License](https://img.shields.io/github/license/eizedev/ha-managed-switch?cacheSeconds=3600)](https://github.com/eizedev/ha-managed-switch/blob/main/LICENSE) |
+| [![HACS default](https://img.shields.io/badge/HACS-default-41BDF5?cacheSeconds=3600)](https://hacs.xyz/) | [![Release](https://img.shields.io/github/v/release/eizedev/ha-managed-switch?cacheSeconds=3600)](https://github.com/eizedev/ha-managed-switch/releases) | [![CI](https://github.com/eizedev/ha-managed-switch/actions/workflows/ci.yml/badge.svg)](https://github.com/eizedev/ha-managed-switch/actions/workflows/ci.yml) | [![License](https://img.shields.io/github/license/eizedev/ha-managed-switch?cacheSeconds=3600)](https://github.com/eizedev/ha-managed-switch/blob/main/LICENSE) |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eizedev/ha-managed-switch/main/assets/header-dark.svg">
@@ -50,14 +50,8 @@ Switch**, and choose the switch. Details: [Switch card](https://ha-managed-switc
 
 ## Install
 
-In HACS, add this repository as a custom repository of the type *Integration* (or use the button
-above), install **Managed Switch (SNMP)** and restart Home Assistant:
-
-```text
-https://github.com/eizedev/ha-managed-switch
-```
-
-Then add the integration once per switch. Requires Home Assistant 2026.10.3 or newer. Details:
+In HACS, search for **Managed Switch (SNMP)** (or use the button above), install it and restart
+Home Assistant. Then add the integration once per switch. Requires Home Assistant 2026.10.3 or newer. Details:
 [Installation](https://ha-managed-switch.eize.dev/installation/).
 
 ## Blueprints
