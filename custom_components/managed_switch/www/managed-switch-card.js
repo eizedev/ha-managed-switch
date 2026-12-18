@@ -243,7 +243,7 @@ var N=globalThis,U=N.ShadowRoot&&(N.ShadyCSS===void 0||N.ShadyCSS.nativeShadow)&
       .schema=${this._schema()}
       .computeLabel=${this._label}
       @value-changed=${this._changed}
-    ></ha-form>`}};customElements.get("managed-switch-card")||(customElements.define("managed-switch-card",rt),customElements.define("managed-switch-card-editor",at));var D=window;D.customCards=D.customCards??[];D.customCards.some(n=>n.type==="managed-switch-card")||D.customCards.push({type:"managed-switch-card",name:"Managed Switch",description:"The front panel of a managed switch: ports by link and speed, PoE, connected devices.",preview:!0,documentationURL:"https://ha-managed-switch.eize.dev/card/"});console.info("%c MANAGED-SWITCH-CARD %c 0.6.0 ","color:#fff;background:#4078f2","");export{rt as ManagedSwitchCard,at as ManagedSwitchCardEditor};
+    ></ha-form>`}};customElements.get("managed-switch-card")||(customElements.define("managed-switch-card",rt),customElements.define("managed-switch-card-editor",at));var D=window;D.customCards=D.customCards??[];D.customCards.some(n=>n.type==="managed-switch-card")||D.customCards.push({type:"managed-switch-card",name:"Managed Switch",description:"The front panel of a managed switch: ports by link and speed, PoE, connected devices.",preview:!0,documentationURL:"https://ha-managed-switch.eize.dev/card/"});console.info("%c MANAGED-SWITCH-CARD %c 0.6.1 ","color:#fff;background:#4078f2","");export{rt as ManagedSwitchCard,at as ManagedSwitchCardEditor};
 /*! Bundled license information:
 
 @lit/reactive-element/css-tag.js:
