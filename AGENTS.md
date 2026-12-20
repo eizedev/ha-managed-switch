@@ -49,7 +49,8 @@ hassfest and the HACS check run in CI only.
   this settings file, so keep these keys.
 - **Website**: `docs/` and `zensical.toml` are https://ha-managed-switch.eize.dev/, built by
   `.github/workflows/docs.yml` with the shared design from eizedev/brand (`docs-site/`);
-  `docs/assets/site.css` is copied in at build time and not committed. Help links in the config
+  `docs/assets/site.css` and the footer `overrides/partials/copyright.html` are copied in at build
+  time and not committed. Help links in the config
   flow point to sections of `docs/configuration.md` (`DOCS_*` in `config_flow.py`). The example
   dashboard lives once, in `docs/assets/example-dashboard.yaml`; the blueprint in `blueprints/`.
 
