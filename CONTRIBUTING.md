@@ -22,6 +22,11 @@ uv run ruff check . && uv run ruff format --check .
 uv run mypy
 ```
 
+CI also runs the tests on the oldest supported Home Assistant, `homeassistant` in `hacs.json`. To
+raise it, change README, `docs/index.md`, `docs/installation.md` and
+`scripts/demo/requirements.txt` with it; a test compares them. The demo's `home-assistant-frontend`
+is the version that Home Assistant pins in its `package_constraints.txt`.
+
 The switch card (TypeScript, Lit) lives in `card/` and is built into
 `custom_components/managed_switch/www/managed-switch-card.js`, which is committed: HACS installs
 the integration's folder as it is in the repository. After a change to the card, or to the

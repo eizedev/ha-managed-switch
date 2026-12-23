@@ -14,7 +14,7 @@ from typing import Any, ClassVar
 from aiosnmpswitch import PysnmpTransport, RecordedTransport, SnmpError, Value
 from aiosnmpswitch.diagnostics import load_recording
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.managed_switch.const import (
     CONF_AUTH_KEY,
@@ -109,11 +109,6 @@ def fake_snmp(monkeypatch: pytest.MonkeyPatch) -> Generator[None]:
     monkeypatch.setattr("custom_components.managed_switch.create_engine", create_engine)
     yield
     FakeTransport.errors = {}
-
-
-@pytest.fixture(autouse=True)
-def auto_enable_custom_integrations(enable_custom_integrations: None) -> None:
-    """Load the integration from custom_components."""
 
 
 def entry_data(host: str, version: str = "2c") -> dict[str, Any]:
