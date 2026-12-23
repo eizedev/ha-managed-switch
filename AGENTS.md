@@ -19,7 +19,9 @@ uv run mypy                   # strict
 cd card && npm ci --ignore-scripts && npm run typecheck && npm test && npm run build
 ```
 
-hassfest and the HACS check run in CI only.
+hassfest, the HACS check and the tests on the oldest supported Home Assistant (`hacs.json`) run in
+CI only. README, `docs/index.md`, `docs/installation.md` and the demo's `requirements.txt` name
+that minimum too; a test keeps them equal.
 
 ## Rules that matter here
 

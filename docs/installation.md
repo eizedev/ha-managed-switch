@@ -1,6 +1,6 @@
 # Installation
 
-Requires Home Assistant 2026.10.3 or newer.
+Requires Home Assistant 2026.11.0 or newer.
 
 ## In HACS
 

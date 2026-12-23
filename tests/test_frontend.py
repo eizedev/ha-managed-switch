@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 from homeassistant.core import HomeAssistant
 from homeassistant.setup import async_setup_component
-from pytest_homeassistant_custom_component.typing import ClientSessionGenerator
+from pytest_homeassistant.typing import ClientSessionGenerator
 
 from custom_components.managed_switch.const import DOMAIN
 from custom_components.managed_switch.frontend import CARD_FILE, CARD_URL

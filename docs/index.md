@@ -34,7 +34,7 @@ hide:
 
 ## Before you start
 
-- Home Assistant 2026.10.3 or newer.
+- Home Assistant 2026.11.0 or newer.
 - Read-only SNMP access on every switch (SNMPv3 recommended, v2c works): [SNMP access](configuration.md#snmp-access).
 - LLDP on on every switch, and all switches added, so the links between them are recognised.
 - Tested on HPE OfficeConnect 1920S and HPE Instant On 1930; other managed switches with the
